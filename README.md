@@ -35,7 +35,7 @@ china-pv-exports-health-equity/
    ```bash
    pip install -r requirements.txt
    ```
-2. **Place the published Source Data workbook** (`ZZH_Sourcedata_261209_NC最终投稿版.xlsx` renamed or passed as `--source-data`) in `data/Source_Data.xlsx` (see `data/README.md`).
+2. **Place the published Source Data workbook** (`ZZH_Sourcedata.xlsx` renamed or passed as `--source-data`) in `data/Source_Data.xlsx` (see `data/README.md`).
 3. **Run the complete reproduction & assertion pipeline**:
    ```bash
    python scripts/run_all.py --source-data data/Source_Data.xlsx

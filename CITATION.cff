@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data workflow, please cite the accompanying manuscript."
+title: "Analysis code for: China's solar photovoltaic exports deliver substantial yet unequal global health benefits"
+version: "2.0.0"
+date-released: "2026-12-09"
+license: MIT
+authors:
+  - family-names: "Authors"
+    given-names: "Corresponding"

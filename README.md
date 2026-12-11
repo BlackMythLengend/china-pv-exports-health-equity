@@ -1,6 +1,6 @@
 # China's Solar Photovoltaic Exports Deliver Substantial Yet Unequal Global Health Benefits
 
-Reproducible analysis, sensitivity verification, economic valuation, fixed-capacity deployment reallocation counterfactual, and figure-reproduction code accompanying the *Nature Communications* manuscript *"China’s solar photovoltaic exports deliver substantial yet unequal global health benefits"*.
+Reproducible analysis, sensitivity verification, economic valuation, fixed-capacity deployment reallocation counterfactual, and figure-reproduction code accompanying the manuscript *"China’s solar photovoltaic exports deliver substantial yet unequal global health benefits"*.
 
 ## Overview
 
